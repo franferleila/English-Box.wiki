@@ -1,18 +1,18 @@
 An ageing woman waits calmly on her hospital bed for her regular "gentleman visitor from out of town". She urges her relatives away. She knows they can't possibly see him, and it's his company she wants. Another, while attending a clinic, notices five women trying on fur coats on a hot summer's day. A man walks past a French bakery. He hears the sounds of "Alouette, gentille alouette" coming out of its doors. He is alone to hear it. The song is only for him and it's there every time he passes.
 
-<Una envejecida mujer espera tranquilamente en su cama de hospital, por su regular "caballero que la visita desde fuera de la ciudad". Ella empuja a sus parientes lejos. Ella sabe que ellos no pueden verlo, y esta es la compañía que ella quiere. Otra, mientras está asistiendo una clínica, avisa que cinco mujeres están trayendo abrigos de piel en un caliente día de verano. Un hombre pasa por una panadería francesa. El escucha el sonido de "Alouette, gentil Alouette" que sale de las puertas. El está sólo para oírlo. La canción es sólo para él y está allí cada vez que pasa.>
+    Una envejecida mujer espera tranquilamente en su cama de hospital, por su regular "caballero que la visita desde fuera de la ciudad". Ella empuja a sus parientes lejos. Ella sabe que ellos no pueden verlo, y esta es la compañía que ella quiere. Otra, mientras está asistiendo una clínica, avisa que cinco mujeres están trayendo abrigos de piel en un caliente día de verano. Un hombre pasa por una panadería francesa. El escucha el sonido de "Alouette, gentil Alouette" que sale de las puertas. El está sólo para oírlo. La canción es sólo para él y está allí cada vez que pasa.>
 
 Driving along a highway, a woman detects a weird smell: it resembles "shit, puke, burning flesh and rotten eggs". It pursues her for miles and days.
 
-<Conduciendo por una carretera, una mujer detecta una extraño olor: se parece "mierda, vómito, carne quemada y huevos podridos". La persigue por millas y días.>
+    Conduciendo por una carretera, una mujer detecta una extraño olor: se parece "mierda, vómito, carne quemada y huevos podridos". La persigue por millas y días.>
 
 Trapped in a crevasse after falling from an ice ledge in the Andes, his leg broken, a mountain climber hears "a clean and sharp and commanding" voice which obliterates all the chatter in his own mind: if he obeys it, he knows he will be all right. He is.
 
-<Atrapado en una grieta después de caer de una plataforma de hielo en los Andes, la pierna rota, un escalador de montañas escucha "una limpia y fuerte y dominante" voz que arrasa con toda la charla en su propia mente: si él obdece, él sabe que estará todo bien. Él es.>
+   Atrapado en una grieta después de caer de una plataforma de hielo en los Andes, la pierna rota, un escalador de montañas escucha "una limpia y fuerte y dominante" voz que arrasa con toda la charla en su propia mente: si él obdece, él sabe que estará todo bien. Él es.>
 
 I have long thought of the neurologist Oliver Sacks as the greatest living ethnographer of those fascinating tribes who live on the outer and still largely uncharted shores of the land of Mind-and-Brain. Here, inhabitants suffer from strange talents: they mistake their wives for hats, can communicate better with animals than humans, have phantom limbs, outlandish tics or prodigious memories, artistic and musical skills. Other more familiar abilities may be compromised, but for all that their humanity is great.
 
-<He tenido largos pensamientos del neurólogo Oliver Sacks como el mayor etnógrafo viviente de estas fascinantes tribus que viven fuera y que mantienen en gran parte, costas inexploradas en la tierra de mente y cerebro. Aquí, 
+   He tenido largos pensamientos del neurólogo Oliver Sacks como el mayor etnógrafo viviente de estas fascinantes tribus que viven fuera y que mantienen en gran parte, costas inexploradas en la tierra de mente y cerebro. Aquí, habitantes sufren the extraños talentos:  
 
 Sacks's reports from these climes are filled with scintillating detail. He has an ability to evoke on the page the fullness of a life that includes yet moves beyond whatever "peculiarity" it may also contain. In this he is like the best of 19th-century doctors: a humane physician interested in a full clinical case, a patient history, and not merely the location of a surface symptom to be classified as a disease and somehow eradicated. Sacks himself cites that earlier neurologist, Sigmund Freud, and the wonderfully named Edward Liveing, author of an 1873 treatise on migraine, as inspirations.
 
